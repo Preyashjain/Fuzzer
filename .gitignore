@@ -1,0 +1,8 @@
+# Build output
+target/lookup
+
+# Fuzzer output (regenerate with fuzzer/fuzz.py)
+fuzzer/crashes/
+
+__pycache__/
+.DS_Store
